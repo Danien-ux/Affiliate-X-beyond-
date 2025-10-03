@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Affiliate Store</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amazon+Ember&display=swap" rel="stylesheet">
+    <style>
+        /* CSS will be added here */
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <button id="menu-btn" class="menu-btn"><i class="fas fa-bars"></i></button>
+            <a href="#" class="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon Logo">
+            </a>
+        </div>
+        <div class="header-center">
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Search products">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+        <div class="header-right">
+            <a href="#" class="header-link">Hello</a>
+            <a href="#" class="header-link">Cart</a>
+        </div>
+    </header>
+
+    <div id="admin-sidebar" class="admin-sidebar">
+        <div class="sidebar-header">
+            <h3>Admin Panel</h3>
+            <button id="close-sidebar-btn" class="close-btn"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="sidebar-content">
+            <h4>Add New Post</h4>
+            <form id="add-product-form">
+                <input type="text" id="product-name" placeholder="Product Name" required>
+                <textarea id="product-description" placeholder="Description" required></textarea>
+                <input type="text" id="product-link" placeholder="Amazon Affiliate Link" required>
+                <label>
+                    <input type="checkbox" id="is-trending"> Trending
+                </label>
+                <label>
+                    <input type="checkbox" id="is-most-viewed"> Most Viewed
+                </label>
+                <button type="submit" class="submit-btn">Post Product</button>
+            </form>
+
+            <hr>
+
+            <h4>Recent Posts</h4>
+            <ul id="admin-posts-list"></ul>
+        </div>
+    </div>
+
+    <div id="main-content" class="main-content">
+        <section class="banner-section">
+            <img src="https://via.placeholder.com/1500x300.png?text=Explore+Curated+Products" alt="Affiliate Banner">
+        </section>
+
+        <section class="product-grid-section" id="trending-section">
+            <h2>Trending Products</h2>
+            <div class="product-grid" id="trending-products"></div>
+        </section>
+
+        <section class="product-grid-section" id="most-viewed-section">
+            <h2>Most Viewed</h2>
+            <div class="product-grid" id="most-viewed-products"></div>
+        </section>
+
+        <section class="product-grid-section">
+            <h2>All Posts</h2>
+            <div class="product-grid" id="all-products"></div>
+        </section>
+    </div>
+
+    <div id="password-overlay" class="overlay">
+        <div class="password-prompt">
+            <p>Enter Admin Password:</p>
+            <input type="password" id="password-input">
+            <button id="submit-password-btn">Submit</button>
+        </div>
+    </div>
+
+</body>
+              </html>
+  
